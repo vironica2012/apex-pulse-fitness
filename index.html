@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apex Pulse Fitness - Premium luxury modern fitness & wellness gym. Unleash your peak performance with 24/7 access, elite trainers, and custom programs.">
+  <title>Apex Pulse Fitness | Unleash Your Peak Performance</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animation.css">
+  
+  <!-- JavaScript (Deferred) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="#hero" class="logo">
+        <span class="logo-text">APEX<span class="highlight">PULSE</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#programs" class="nav-link">Programs</a></li>
+          <li class="nav-item"><a href="#trainers" class="nav-link">Coaches</a></li>
+          <li class="nav-item"><a href="#membership" class="nav-link">Membership</a></li>
+          <li class="nav-item"><a href="#bmi-calculator" class="nav-link">BMI Calc</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary nav-cta">Join Now</a>
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="badge badge-neon">Luxury Fitness & Wellness</span>
+          <h1 class="hero-title">UNLEASH YOUR <span class="text-gradient">PEAK PERFORMANCE</span></h1>
+          <p class="hero-subtitle">Experience next-generation bio-tracking, world-class athletic coaching, and ultra-premium training environments engineered for victory.</p>
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary btn-lg">Start Free Trial <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#programs" class="btn btn-outline btn-lg">Explore Programs</a>
+          </div>
+        </div>
+
+        <div class="hero-stats-grid">
+          <div class="stat-card">
+            <h3 class="stat-number" data-target="24">24/7</h3>
+            <p class="stat-label">VIP Access</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="stat-number" data-target="50">50+</h3>
+            <p class="stat-label">Master Trainers</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="stat-number" data-target="15">15k+</h3>
+            <p class="stat-label">Peak Members</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="stat-number" data-target="100">100%</h3>
+            <p class="stat-label">Results Driven</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & PHILOSOPHY -->
+    <section class="about-section section-padding" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <div class="about-img-box">
+              <div class="img-placeholder" aria-label="Luxury Gym Floor Interior">
+                <i class="fa-solid fa-dumbbell"></i>
+                <span>STATE-OF-THE-ART FACILITY</span>
+              </div>
+            </div>
+            <div class="experience-badge">
+              <span class="exp-num">10+</span>
+              <span class="exp-text">Years of Excellence</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-tagline">Why Apex Pulse</span>
+            <h2 class="section-title">REDIFINING THE BOUNDARIES OF <span class="text-gradient">HUMAN POTENTIAL</span></h2>
+            <p class="about-text">Apex Pulse is not just a gym—it is an athletic sanctuary built for individuals who demand uncompromising quality. We combine biomechanical technology, recovery cryotherapy, and custom biometric nutrition with elite mentorship.</p>
+
+            <ul class="features-list">
+              <li class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-microchip"></i></div>
+                <div>
+                  <h4>Biometric Performance Tracking</h4>
+                  <p>Real-time heart rate, power output, and movement analysis on every machine.</p>
+                </div>
+              </li>
+              <li class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-spa"></i></div>
+                <div>
+                  <h4>Cryo & Hydrothermal Recovery</h4>
+                  <p>Full-spectrum infrared saunas, cold plunge pools, and hyperbaric suites.</p>
+                </div>
+              </li>
+              <li class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-user-ninja"></i></div>
+                <div>
+                  <h4>Olympic-Tier Coaching</h4>
+                  <p>Learn directly from certified exercise physiologists and former pro athletes.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS / CLASSES SECTION -->
+    <section class="programs-section section-padding" id="programs">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline">Precision Training</span>
+          <h2 class="section-title">WORLD-CLASS <span class="text-gradient">PROGRAMS</span></h2>
+          <p class="section-subtitle">Tailored metabolic, strength, and restoration regimens crafted to match your physical goals.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="program-filters">
+          <button class="filter-btn active" data-filter="all">All Programs</button>
+          <button class="filter-btn" data-filter="strength">Strength</button>
+          <button class="filter-btn" data-filter="hiit">HIIT</button>
+          <button class="filter-btn" data-filter="yoga">Yoga & Mobility</button>
+          <button class="filter-btn" data-filter="cardio">Cardio</button>
+          <button class="filter-btn" data-filter="boxing">Boxing</button>
+        </div>
+
+        <!-- Filterable Grid -->
+        <div class="programs-grid" id="programs-grid">
+          <div class="program-card" data-category="strength">
+            <div class="program-card-header">
+              <span class="program-category">Strength</span>
+              <i class="fa-solid fa-weight-hanging"></i>
+            </div>
+            <h3 class="program-title">Hypertrophy & Power</h3>
+            <p class="program-desc">Progressive overload protocols focused on building dense lean muscle mass and explosive power output.</p>
+            <div class="program-meta">
+              <span><i class="fa-regular fa-clock"></i> 60 Mins</span>
+              <span><i class="fa-solid fa-gauge-high"></i> High Intensity</span>
+            </div>
+          </div>
+
+          <div class="program-card" data-category="hiit">
+            <div class="program-card-header">
+              <span class="program-category">HIIT</span>
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h3 class="program-title">Apex Metabolic Conditioning</h3>
+            <p class="program-desc">High-octane interval circuits designed to maximize caloric burn and elevate metabolic rate for up to 36 hours.</p>
+            <div class="program-meta">
+              <span><i class="fa-regular fa-clock"></i> 45 Mins</span>
+              <span><i class="fa-solid fa-gauge-high"></i> Extreme</span>
+            </div>
+          </div>
+
+          <div class="program-card" data-category="yoga">
+            <div class="program-card-header">
+              <span class="program-category">Yoga</span>
+              <i class="fa-solid fa-om"></i>
+            </div>
+            <h3 class="program-title">Kinetic Flow & Restoration</h3>
+            <p class="program-desc">Deep myofascial release, dynamic breathwork, and joint stability sequences for elite athletic longevity.</p>
+            <div class="program-meta">
+              <span><i class="fa-regular fa-clock"></i> 60 Mins</span>
+              <span><i class="fa-solid fa-gauge-simple"></i> Low-Moderate</span>
+            </div>
+          </div>
+
+          <div class="program-card" data-category="cardio">
+            <div class="program-card-header">
+              <span class="program-category">Cardio</span>
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h3 class="program-title">Zone 2 Endurance Tech</h3>
+            <p class="program-desc">Sustained aerobic conditioning utilizing wattage-matched ergometers and live pulse tracking.</p>
+            <div class="program-meta">
+              <span><i class="fa-regular fa-clock"></i> 50 Mins</span>
+              <span><i class="fa-solid fa-gauge-med"></i> Moderate</span>
+            </div>
+          </div>
+
+          <div class="program-card" data-category="boxing">
+            <div class="program-card-header">
+              <span class="program-category">Boxing</span>
+              <i class="fa-solid fa-hand-fist"></i>
+            </div>
+            <h3 class="program-title">Championship Striking</h3>
+            <p class="program-desc">Technical heavy-bag work, footwork mechanics, and defensive slipping drills for total body conditioning.</p>
+            <div class="program-meta">
+              <span><i class="fa-regular fa-clock"></i> 55 Mins</span>
+              <span><i class="fa-solid fa-gauge-high"></i> High Intensity</span>
+            </div>
+          </div>
+
+          <div class="program-card" data-category="strength">
+            <div class="program-card-header">
+              <span class="program-category">Strength</span>
+              <i class="fa-solid fa-person-praying"></i>
+            </div>
+            <h3 class="program-title">Olympic Lifting Mechanics</h3>
+            <p class="program-desc">Barbell velocity analysis, snatch and clean & jerk refinement guided by certified lifting coaches.</p>
+            <div class="program-meta">
+              <span><i class="fa-regular fa-clock"></i> 75 Mins</span>
+              <span><i class="fa-solid fa-gauge-high"></i> High Intensity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONAL TRAINERS / COACHES -->
+    <section class="trainers-section section-padding" id="trainers">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline">Elite Mentorship</span>
+          <h2 class="section-title">MEET OUR <span class="text-gradient">MASTER COACHES</span></h2>
+          <p class="section-subtitle">World-recognized physiologists and trainers committed to elevating your athletic boundaries.</p>
+        </div>
+
+        <div class="trainers-grid">
+          <!-- Coach 1 -->
+          <div class="trainer-card">
+            <div class="trainer-img-holder">
+              <i class="fa-solid fa-user-astronaut"></i>
+            </div>
+            <div class="trainer-info">
+              <h3 class="trainer-name">Marcus Vance</h3>
+              <p class="trainer-role">Head of Athletic Performance</p>
+              <div class="trainer-tags">
+                <span class="tag">12+ Yrs Exp</span>
+                <span class="tag">CSCS Certified</span>
+                <span class="tag">Hypertrophy</span>
+              </div>
+              <div class="trainer-socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coach 2 -->
+          <div class="trainer-card">
+            <div class="trainer-img-holder">
+              <i class="fa-solid fa-user-shield"></i>
+            </div>
+            <div class="trainer-info">
+              <h3 class="trainer-name">Elena Rostova</h3>
+              <p class="trainer-role">Director of Mobility & Recovery</p>
+              <div class="trainer-tags">
+                <span class="tag">9+ Yrs Exp</span>
+                <span class="tag">DPT Physiology</span>
+                <span class="tag">Restoration</span>
+              </div>
+              <div class="trainer-socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coach 3 -->
+          <div class="trainer-card">
+            <div class="trainer-img-holder">
+              <i class="fa-solid fa-user-ninja"></i>
+            </div>
+            <div class="trainer-info">
+              <h3 class="trainer-name">Jaxson Thorne</h3>
+              <p class="trainer-role">Combat & HIIT Specialist</p>
+              <div class="trainer-tags">
+                <span class="tag">10+ Yrs Exp</span>
+                <span class="tag">Pro Fighter</span>
+                <span class="tag">Metabolic</span>
+              </div>
+              <div class="trainer-socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERSHIP PRICING PLANS -->
+    <section class="pricing-section section-padding" id="membership">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline">Membership Tier</span>
+          <h2 class="section-title">INVEST IN YOUR <span class="text-gradient">EVOLUTION</span></h2>
+          <p class="section-subtitle">No long-term contracts. Transparent luxury pricing with custom perks.</p>
+
+          <!-- Billing Toggle Switch -->
+          <div class="billing-toggle-wrapper">
+            <span class="toggle-label" id="label-monthly">Monthly Billing</span>
+            <label class="switch">
+              <input type="checkbox" id="pricing-toggle" aria-label="Toggle between monthly and yearly billing">
+              <span class="slider round"></span>
+            </label>
+            <span class="toggle-label" id="label-yearly">Annual Billing <span class="badge-save">Save 20%</span></span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1 -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3 class="plan-title">Pulse Select</h3>
+              <p class="plan-desc">For driven individuals seeking premier equipment & facility access.</p>
+              <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="amount" data-monthly="149" data-yearly="119">149</span>
+                <span class="period">/month</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fa-solid fa-check"></i> 24/7 Access to Main Training Floor</li>
+              <li><i class="fa-solid fa-check"></i> Biometric Locker & Towel Service</li>
+              <li><i class="fa-solid fa-check"></i> Apex Fitness Mobile App Integration</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Infrared Cryo Spa Access</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Dedicated 1-on-1 Master Coach</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Choose Select</a>
+          </div>
+
+          <!-- Tier 2 (Featured) -->
+          <div class="pricing-card featured">
+            <div class="popular-badge">MOST POPULAR</div>
+            <div class="pricing-header">
+              <h3 class="plan-title">Pulse Elite</h3>
+              <p class="plan-desc">Comprehensive access including group classes and recovery thermal suites.</p>
+              <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="amount" data-monthly="249" data-yearly="199">249</span>
+                <span class="period">/month</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fa-solid fa-check"></i> All Select Membership Perks</li>
+              <li><i class="fa-solid fa-check"></i> Unlimited HIIT, Yoga & Boxing Classes</li>
+              <li><i class="fa-solid fa-check"></i> Infrared Sauna & Cold Plunge Suite</li>
+              <li><i class="fa-solid fa-check"></i> 2 Complimentary Monthly Cryo Sessions</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Dedicated 1-on-1 Master Coach</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Choose Elite</a>
+          </div>
+
+          <!-- Tier 3 -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3 class="plan-title">Apex Pinnacle</h3>
+              <p class="plan-desc">The ultimate bespoke athletic & physiological transformation protocol.</p>
+              <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="amount" data-monthly="449" data-yearly="359">449</span>
+                <span class="period">/month</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fa-solid fa-check"></i> All Elite Membership Perks</li>
+              <li><i class="fa-solid fa-check"></i> Unlimited Cryo Spa & Hydro-Thermal Access</li>
+              <li><i class="fa-solid fa-check"></i> Weekly 1-on-1 Personal Coaching Session</li>
+              <li><i class="fa-solid fa-check"></i> Monthly VO2 Max & Metabolic Diagnostics</li>
+              <li><i class="fa-solid fa-check"></i> VIP Guest Pass (4 per month)</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Choose Pinnacle</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DYNAMIC BMI CALCULATOR -->
+    <section class="bmi-section section-padding" id="bmi-calculator">
+      <div class="container">
+        <div class="bmi-card-wrapper">
+          <div class="bmi-content">
+            <span class="section-tagline">Health Analytics</span>
+            <h2 class="section-title">CALCULATE YOUR <span class="text-gradient">BMI</span></h2>
+            <p>Assess your Body Mass Index in real time. Combine this metric with our on-site DEXA scanning for complete physical intelligence.</p>
+            
+            <form id="bmi-form" class="bmi-form">
+              <!-- Unit Selector -->
+              <div class="bmi-unit-selector">
+                <label class="radio-label">
+                  <input type="radio" name="bmi-unit" value="metric" checked id="unit-metric"> Metric (cm / kg)
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="bmi-unit" value="imperial" id="unit-imperial"> Imperial (in / lbs)
+                </label>
+              </div>
+
+              <div class="bmi-inputs-grid">
+                <!-- Height Input -->
+                <div class="form-group">
+                  <label for="bmi-height" id="height-label">Height (cm)</label>
+                  <input type="number" id="bmi-height" placeholder="e.g. 180" min="50" max="250" required>
+                </div>
+
+                <!-- Weight Input -->
+                <div class="form-group">
+                  <label for="bmi-weight" id="weight-label">Weight (kg)</label>
+                  <input type="number" id="bmi-weight" placeholder="e.g. 75" min="20" max="300" required>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Calculate Index</button>
+            </form>
+          </div>
+
+          <!-- BMI Result Panel -->
+          <div class="bmi-result-panel" id="bmi-result-panel">
+            <div class="bmi-placeholder-text" id="bmi-placeholder">
+              <i class="fa-solid fa-calculator"></i>
+              <p>Enter your height and weight to calculate your score.</p>
+            </div>
+            
+            <div class="bmi-score-box hidden" id="bmi-score-box">
+              <span class="result-title">Your Score</span>
+              <div class="result-number" id="bmi-value">--.-</div>
+              <div class="result-category" id="bmi-category">---</div>
+              <p class="result-advice" id="bmi-advice">---</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN / CONTACT FORM -->
+    <section class="contact-section section-padding" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-tagline">Get In Touch</span>
+            <h2 class="section-title">START YOUR <span class="text-gradient">TRANSFORMATION</span></h2>
+            <p>Schedule a private facility walkthrough or secure your VIP trial pass. Our concierges are standing by 24/7.</p>
+
+            <div class="contact-details">
+              <div class="detail-item">
+                <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <h5>Location</h5>
+                  <p>750 Pinnacle Boulevard, Suite 100, Metro City</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <h5>Email Enquiries</h5>
+                  <p>concierge@apexpulsefitness.com</p>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <h5>Direct Phone</h5>
+                  <p>+1 (800) 555-APEX</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper">
+            <form id="join-form" class="join-form" novalidate>
+              <h3 class="form-title">Claim VIP Trial Pass</h3>
+              
+              <div class="form-group">
+                <label for="full-name">Full Name *</label>
+                <input type="text" id="full-name" name="fullName" placeholder="John Doe" required>
+                <span class="error-msg" id="error-full-name">Please enter your full name.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                <span class="error-msg" id="error-email">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required>
+                <span class="error-msg" id="error-phone">Please enter a valid phone number.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="preferred-plan">Interested Plan</label>
+                <select id="preferred-plan" name="preferredPlan">
+                  <option value="select">Pulse Select ($149/mo)</option>
+                  <option value="elite" selected>Pulse Elite ($249/mo)</option>
+                  <option value="pinnacle">Apex Pinnacle ($449/mo)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Goals or Special Requests</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about your fitness goals..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+
+              <div class="form-success-message hidden" id="form-success-msg">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Application Received!</h4>
+                  <p>Your VIP access pass has been queued. Our concierge team will contact you within 2 hours.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER & DISCLAIMER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="logo">
+            <span class="logo-text">APEX<span class="highlight">PULSE</span></span>
+          </a>
+          <p class="footer-about">Where athletic engineering meets luxury wellness. Elevate your physical boundaries with intelligent bio-tracking and elite coaching.</p>
+        </div>
+
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h5 class="footer-title">Navigation</h5>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#programs">Programs</a></li>
+              <li><a href="#trainers">Coaches</a></li>
+              <li><a href="#membership">Membership</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5 class="footer-title">Socials</h5>
+            <div class="footer-social-icons">
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col newsletter-col">
+            <h5 class="footer-title">VIP Newsletter</h5>
+            <p>Subscribe for high-performance training guides and exclusive guest passes.</p>
+            <form id="newsletter-form" class="newsletter-form">
+              <input type="email" id="newsletter-email" placeholder="Your email..." required>
+              <button type="submit" class="btn btn-primary" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+            <span class="newsletter-success hidden" id="newsletter-success">Subscribed successfully!</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Apex Pulse Fitness. All rights reserved.</p>
+        <p class="portfolio-disclaimer">
+          <strong>Disclaimer:</strong> This website is created by VB Nova for portfolio display purposes only. All brand names, images, and services mentioned are entirely fictional.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
